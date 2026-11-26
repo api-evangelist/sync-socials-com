@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sync Socials provides an AI‑powered social media scheduling and automation platform. Users can create content with artificial intelligence, schedule posts, and manage multiple social accounts from a single workspace. The service connects to platforms such as TikTok, YouTube, LinkedIn, Discord, Slack, Telegram, Facebook Pages, Instagram professional accounts, and X/Twitter (with publishing limits on the free tier). It offers a 7‑day free trial and integrates via MCP for AI agents to publish content automatically.
+Sync Socials is an AI-powered social media scheduler and automation platform that lets users create content with AI, schedule posts, and manage multiple social accounts from a single workspace. It offers integration with AI agents via MCP and provides a free 7‑day trial. The service aims to streamline social media management for businesses and creators.
 
-**Areas:** AI Content Creation · Scheduling · Automation · Integrations · MCP API
+**Areas:** Company · AI · Social Media · Scheduler · Automation
 
 ## Sync Socials on APIs.io
 
@@ -87,26 +87,24 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://sync-socials.com/)
-- [Documentation](https://github.com/DamianoTobasco/sync-socials-agent)
-- [Pricing](https://sync-socials.com/#pricing)
 - [Support](https://sync-socials.com/help/)
 - [Terms of service](https://app.sync-socials.com/terms)
 - [Privacy policy](https://app.sync-socials.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 14.5** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 12.3** — emerging · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 14.3 |
-| Access clarity | 36.2 |
+| Developer ergonomics | 4.8 |
+| Access clarity | 34.2 |
 
-**Agent readiness 6.6** — agent-aware
+**Agent readiness 6.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -132,11 +130,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sync-socials-com/](https://apis.io/providers/sync-socials-com/).
 
